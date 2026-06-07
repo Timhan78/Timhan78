@@ -17,7 +17,7 @@ End-to-end Power BI dashboard analysing employee attrition. Star schema, DAX mea
 **[Grant Funding Analysis](https://github.com/Timhan78/charity-grant-analysis)** 
 Analysed 112,516 UK charity grants (filtered from 449,414) to build a funding strategy for small community charities.
 
-**[Crime Data Analysis](https://github.com/Timhan78/...)** 
+**[Crime Data Analysis](https://github.com/Timhan78/Crime_Analysis__Datacamp)** 
 Exploratory analysis of 185,715 crime records: time patterns, night-time hotspots, and victim demographics.
 
 ### Connect
