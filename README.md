@@ -1,8 +1,7 @@
 ### Timur Siraziev · he/him
-
-![Typing SVG](https://readme-typing-svg.demolab.com?font=DM+Sans&size=24&duration=3500&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Timur;Journalist+turned+data+analyst;Turning+data+into+human+stories)
-
 Data Analyst Apprentice with a background in journalism. Focused on data visualisation, humanitarian data analysis, and storytelling.
+
+  ![Typing SVG](https://readme-typing-svg.demolab.com?font=DM+Sans&size=24&duration=3500&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Timur;Journalist+turned+data+analyst;Turning+data+into+human+stories)
 
 - 🔭 Currently completing a Level 4 Data Analyst Apprenticeship (Corndel & Imperial College London)
 - 🌱 Building a portfolio around real charity and social-impact data
