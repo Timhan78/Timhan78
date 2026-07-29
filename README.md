@@ -13,7 +13,7 @@ Data Analyst Apprentice with a background in journalism. Focused on data visuali
 ### Featured Projects
 
 **[Step-Count Analysis](https://github.com/Timhan78/step-count-analysis)**  
-Joined a year of my own Garmin step data to my work rota to test whether working days beat days off — ~6,300 more steps per shift, confirmed by two statistical tests.
+Joined a year of my own Garmin step data to my work rota to test whether working days beat days off  ~6,300 more steps per shift, confirmed by two statistical tests.
 
 **[HR Analytics Dashboard](https://github.com/Timhan78/hr-analytics-powerbi-dashboard)**  
 End-to-end Power BI dashboard analysing employee attrition. Star schema, DAX measures, and real debugging write-ups.
