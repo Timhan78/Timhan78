@@ -3,9 +3,9 @@ Independent social researcher working in the UK charity sector. Focused on data 
 
   ![Typing SVG](https://readme-typing-svg.demolab.com?font=DM+Sans&size=24&duration=3500&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Timur;Journalist+turned+data+analyst;Turning+data+into+human+stories)
 
-- 🔭 Currently completing a Level 4 Data Analyst Apprenticeship (Corndel & Imperial College London)
+- 🔭 Level 4 Data Analyst Apprenticeship (Corndel & Imperial College London)
 - 🌱 Building a portfolio around real charity and social-impact data
-- ✍️ 25 years in journalism, turning complex information into clear stories
+- ✍️ 25 years in media, turning complex information into clear stories
 - 🌐 Website: [timursiraziev.com](https://www.timursiraziev.com/)
 
 **Tools:** Power BI (PL-300 certified) · Python (pandas) · SQL (in progress) · Power Query / DAX
