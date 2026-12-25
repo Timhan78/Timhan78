@@ -1,5 +1,5 @@
 ### Timur Siraziev · he/him
-Data Analyst Apprentice with a background in journalism. Focused on data visualisation, humanitarian data analysis, and storytelling.
+Independent social researcher working in the UK charity sector. Focused on data analysis, visualisation and evidence-based approaches to social challenges.
 
   ![Typing SVG](https://readme-typing-svg.demolab.com?font=DM+Sans&size=24&duration=3500&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Timur;Journalist+turned+data+analyst;Turning+data+into+human+stories)
 
